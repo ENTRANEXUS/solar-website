@@ -1,0 +1,6 @@
+{
+  "name": "Solara Energy - Clean Solar Power Solutions",
+  "description": "A modern, high-converting solar panel company website featuring interactive savings calculator, product showcases, project gallery, pricing tiers, and quote consultation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
